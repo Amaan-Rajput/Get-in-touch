@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- title-image -->
+    <link rel="icon" type="image/x-icon" href="logo.png">
+    <title>Contact us</title>
+    <!-- css-link -->
+    <link rel="stylesheet" href="home.css">
+    <!--aladin-font-link-->
+    <link href="https://fonts.googleapis.com/css2?family=Aladin&display=swap" rel="stylesheet">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init({
+                publicKey: "AJ0fKQafEm-NIc7uJ",
+            });
+        })();
+    </script>
+</head>
+
+<body>
+    <div class="main-content">
+        <form>
+            <h2> Get in tocuh</h2>
+            <hr>
+            <input type="text" name="Name" id="name" placeholder="Name" autocomplete="off" required>
+            <input type="email" name="Email" id="email" placeholder="Email" autocomplete="off" required>
+            <input type="text" name="Subject" id="subject" placeholder="Subject" autocomplete="off" required>
+            <input type="tel" name="number" id="contact" placeholder="Contact No." autocomplete="off" required>
+            <p>type your message</p>
+            <textarea name="message" id="message" required></textarea>
+            <span>Please fill in all the fields correctly so, that I can contact you</span>
+            <button id="btn" type="button" onclick="emailSend()">Send</button>
+        </form>
+    </div>
+    <div class="side-content">
+        <img src="Get-in-touch.png" alt="">
+    </div>
+    
+    <script src="home.js"></script>
+</body>
+
+</html>
